@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Байкал по сезонам — маршруты для первой поездки</title>
+  <meta name="description" content="Пять маршрутов на Байкале и подсказка, в какой сезон какой выбрать.">
+  <link rel="stylesheet" href="./style.css">
+  <!-- Сюда вставьте код счётчика Яндекс Метрики, как можно ближе к началу head -->
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="./">Байкал по сезонам</a>
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="#routes">Маршруты</a></li>
+        <li><a href="#when">Когда ехать</a></li>
+        <li><a href="#about">О сайте</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Байкал: пять маршрутов и когда на них ехать</h1>
+        <p>Озеро длиной около 640 километров выглядит по-разному зимой и летом. Выберите сезон, и мы покажем, что в это время реально сделать за несколько дней.</p>
+        <a class="button" href="#routes">Выбрать маршрут</a>
+      </div>
+      <figure>
+        <img src="./images/lake.svg" width="800" height="500" alt="Горы на дальнем берегу и спокойная вода озера на рассвете">
+      </figure>
+    </section>
+
+    <section id="routes" class="routes">
+      <h2>Маршруты</h2>
+      <div class="filters" role="group" aria-label="Фильтр по сезону" hidden>
+        <button type="button" data-season="all" aria-pressed="true">Все</button>
+        <button type="button" data-season="winter" aria-pressed="false">Зима</button>
+        <button type="button" data-season="summer" aria-pressed="false">Лето</button>
+        <button type="button" data-season="autumn" aria-pressed="false">Осень</button>
+      </div>
+      <p class="found" aria-live="polite"></p>
+
+      <article class="route" data-seasons="summer autumn">
+        <h3>Листвянка и окрестности</h3>
+        <p>Ближайший к Иркутску посёлок на берегу, около 70 километров от города. Подходит для поездки на один-два дня: набережная, байкальский музей, прогулка к смотровой площадке.</p>
+        <p class="meta">Сезон: лето, осень · 1–2 дня</p>
+      </article>
+
+      <article class="route" data-seasons="summer autumn">
+        <h3>Остров Ольхон</h3>
+        <p>Самый большой остров Байкала. Живёт здесь в основном посёлок Хужир, а главная точка маршрута — мыс Бурхан со скалой Шаманка. На остров ведёт паром через пролив Ольхонские Ворота.</p>
+        <p class="meta">Сезон: лето, осень · 3–4 дня</p>
+        <figure>
+          <img src="./images/olkhon.svg" width="800" height="500" alt="Скалистый мыс с одинокой скалой у кромки воды" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="route" data-seasons="winter">
+        <h3>Ледовый Байкал</h3>
+        <p>Зимой озеро покрыто прозрачным льдом, сквозь который видны трещины и пузырьки газа. Лучшее время для поездки — февраль и начало марта: лёд уже толстый, а дни длиннее.</p>
+        <p class="meta">Сезон: зима · 2–3 дня</p>
+        <figure>
+          <img src="./images/ice.svg" width="800" height="500" alt="Ровный лёд с длинными трещинами и низкое солнце над горизонтом" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="route" data-seasons="summer autumn">
+        <h3>Старая Кругобайкальская железная дорога</h3>
+        <p>Тоннели, мосты и галереи начала XX века идут вдоль самой воды. Между Слюдянкой и Портом Байкал можно пройти пешком часть пути или проехать на туристическом поезде.</p>
+        <p class="meta">Сезон: лето, осень · 1 день</p>
+      </article>
+
+      <article class="route" data-seasons="summer">
+        <h3>Большая Байкальская тропа</h3>
+        <p>Длинная пешая тропа вдоль берега. Для первого раза берут один участок на два-три дня, с палаткой и запасом воды. Нужны удобная обувь и непромокаемая куртка.</p>
+        <p class="meta">Сезон: лето · 2–3 дня на участок</p>
+      </article>
+    </section>
+
+    <section id="when" class="when">
+      <h2>Когда ехать</h2>
+      <details>
+        <summary>Зима, январь — март</summary>
+        <p>Морозно и ясно. Озеро замерзает, по льду можно гулять и кататься на коньках. Одежда нужна многослойная, а дни короткие.</p>
+      </details>
+      <details>
+        <summary>Лето, июнь — август</summary>
+        <p>Тепло, но вода остаётся холодной даже в жару. Сезон пеших маршрутов и палаток. Жильё на Ольхоне в июле лучше бронировать заранее.</p>
+      </details>
+      <details>
+        <summary>Осень, сентябрь — октябрь</summary>
+        <p>Меньше туристов и яркая тайга. По вечерам холодно, а погода меняется быстро.</p>
+      </details>
+    </section>
+
+    <section id="about" class="about">
+      <h2>О сайте</h2>
+      <p>Это учебный проект для практической работы по публикации на GitHub Pages и подключению Яндекс Метрики. Данные о маршрутах общие, перед поездкой проверяйте расписание и погоду.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Байкал по сезонам, учебный проект</p>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
