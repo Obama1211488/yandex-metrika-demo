@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Ледяная гладь с трещинами">
+  <rect width="800" height="500" fill="#dbe7ee"/>
+  <rect y="180" width="800" height="320" fill="#a6c8d6"/>
+  <polygon points="0,180 120,120 240,170 380,100 520,165 680,110 800,170 800,180 0,180" fill="#8199a6"/>
+  <circle cx="400" cy="140" r="30" fill="#fbf4e6"/>
+  <g stroke="#e9f4f8" stroke-width="3" fill="none" stroke-linecap="round">
+    <polyline points="60,480 200,380 330,420 470,300"/>
+    <polyline points="330,420 410,490"/>
+    <polyline points="560,490 650,380 780,330"/>
+  </g>
+</svg>
